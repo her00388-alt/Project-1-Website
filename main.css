@@ -19,7 +19,7 @@ a {
 body {
     max-width: 1000px;
     margin: 10px auto;
-    background-color:rgb(220, 178, 220);
+    background-color:rgb(212, 178, 220);
 }
 
 img {
@@ -53,6 +53,7 @@ main {
     text-align: center;
 }
 
+
 .center-list {
     text-align: center; 
 }
@@ -74,13 +75,24 @@ h1 {
     font-size: 34px;
     text-align: center;
     margin: 10px;
+  font-family: "Metamorphous", serif;
+  font-weight: 400;
+  font-style: normal;
 }
+
+
 
 h2 {
     font-size: 25px;
     text-align: center;
     margin: 10px;
+    margin-top: 15px;
 }
+
+p {
+    margin-bottom: 15px;
+}
+
 .cards-container {
   display: grid;
   grid-template-columns: repeat(2, 1fr); 
@@ -91,7 +103,7 @@ h2 {
 }
 
 .card {
-  background-color: #b487b9; 
+  background-color: #b291b8; 
   border-radius: 13px;
   box-shadow: 0 4px 6px rgba(0,0,0,0.1);
   text-align: center;
@@ -117,11 +129,15 @@ h2 {
   font-size: 0.95rem;
 }
 
+  .card:hover {
+        transform: translateY(-5px);
+  }
 
 
 form {
     text-align: center;
 }
+
 button {
     background-color: rgb(167, 115, 154);
     font-family: Georgia, 'Times New Roman', Times, serif;
